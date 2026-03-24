@@ -20,6 +20,7 @@
       font-family: 'SF Mono', 'Fira Code', monospace;
       font-size: 12px;
       z-index: 10;
+      color-scheme: dark;
       width: min(310px, calc(100vw - 32px));
       min-width: 260px;
       box-sizing: border-box;
@@ -125,6 +126,50 @@
       flex: 1 1 auto;
       width: auto;
       min-width: 0;
+      -webkit-appearance: none;
+      appearance: none;
+      height: 18px;
+      background: transparent;
+      cursor: pointer;
+    }
+    .control-row input[type="range"]:focus {
+      outline: none;
+    }
+    .control-row input[type="range"]:focus-visible {
+      outline: 2px solid rgba(255, 255, 255, 0.22);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+    /* Grey bar + light thumb (matches waves-ui.pen dot sliders) */
+    .control-row input[type="range"]::-webkit-slider-runnable-track {
+      height: 4px;
+      background: #444444;
+      border-radius: 2px;
+    }
+    .control-row input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 10px;
+      height: 10px;
+      margin-top: -3px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+    }
+    .control-row input[type="range"]::-moz-range-track {
+      height: 4px;
+      background: #444444;
+      border-radius: 2px;
+    }
+    .control-row input[type="range"]::-moz-range-thumb {
+      width: 10px;
+      height: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+      cursor: pointer;
     }
     .control-row span {
       flex: 0 0 2.5rem;
